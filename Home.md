@@ -4,26 +4,26 @@
 ## abstract
     该系列blog记录了Raphael的成长之路，包括生活、思想和技术等方面。
 ## index
-* Interest
+* **Interest**
 
     个人的兴趣爱好等
    
     以及推荐
-* Technology
+* **Technology**
 
     程序员成长之路（目前J2EE为主）
 
     计算机基础、语言、模式和工程等
 
     [java](https://github.com/Norwaying/b-log/wiki/java)
-* Idea
+* **Idea**
 
     灵感稍纵即逝
    
     拥有点子->跟踪点子->实现点子
 
     [灵感](https://github.com/Norwaying/b-log/wiki/idea)
-* Feeling
+* **Feeling**
 
     生活中的感动、感悟和想法。
 

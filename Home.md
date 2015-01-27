@@ -1,4 +1,5 @@
-Welcome to the b-log wiki!
+Welcome to the Raphael's Blog!
+## index
 * Music & Movie
 * Technology
 * Idea

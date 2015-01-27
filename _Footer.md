@@ -1,1 +1,1 @@
-打豆豆
+Copyright © 1989-2015 RAPHAEL All Rights Reserved

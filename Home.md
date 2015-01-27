@@ -8,6 +8,7 @@ Welcome to the Raphael's Blog!
     程序员成长之路（目前J2EE为主）
 * Idea
     灵感稍纵即逝
+[ref]:https://github.com/Norwaying/b-log/wiki/idea
 
 ## remarks
 如需转载请注明出处。

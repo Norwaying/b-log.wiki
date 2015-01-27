@@ -3,6 +3,12 @@
 ***
 ## abstract
     该系列blog记录了Raphael的成长之路，包括生活、思想和技术等方面。
+
+    who am i ?
+
+    Shandong University(2008-2012) Digital Media ;Dalian University of Technology(2012-2015) Computer Science; Alibaba Group(2014-) R&D;
+
+    Design,Cutting,Effects,Web,J2EE,etc
 ## index
 * **Interest**
 

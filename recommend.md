@@ -9,3 +9,5 @@
 
 ## 游戏推荐
   使命召唤系列（FPS类）
+
+[HOME](https://github.com/Norwaying/b-log/wiki)

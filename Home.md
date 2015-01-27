@@ -1,4 +1,4 @@
 Welcome to the b-log wiki!
-*Music & Movie
-*Technology
-*Idea
+* Music & Movie
+* Technology
+* Idea

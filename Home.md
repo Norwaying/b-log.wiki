@@ -6,9 +6,13 @@
 
     who am i ?
 
-    Shandong University(2008-2012) Digital Media ;Dalian University of Technology(2012-2015) Computer Science; Alibaba Group(2014-) R&D;
+    Shandong University(2008-2012) Digital Media ;
 
-    Design,Cutting,Effects,Web,J2EE,etc
+    Dalian University of Technology(2012-2015) Computer Science;
+  
+    Alibaba Group(2014-) R&D;
+
+    Design,Cutting,Effects,ad hoc,Web,J2EE,distributed,etc
 ## index
 * **Interest**
 
